@@ -1,0 +1,6 @@
+{
+  "name": "DeskOffice",
+  "description": "Offline Windows Word Desktop-style document suite and Adobe Acrobat-style PDF editor with Bengali Unicode/ANSI support, equations, tables, custom fonts, and local OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
